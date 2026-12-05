@@ -1,0 +1,10 @@
+{
+  "name": "pages-gate",
+  "version": "1.0.0",
+  "description": "Password-protect any Cloudflare Pages site with one file.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "repository": "github:bossalone/pages-gate",
+  "keywords": ["cloudflare", "cloudflare-pages", "password", "auth", "middleware", "static-site"]
+}
