@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bossalone/pages-gate/actions/workflows/test.yml"><img src="https://github.com/bossalone/pages-gate/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
+  <a href="https://github.com/velutinous/pages-gate/actions/workflows/test.yml"><img src="https://github.com/velutinous/pages-gate/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
   <img src="https://img.shields.io/badge/dependencies-0-2CB67D" alt="Zero dependencies" />
   <img src="https://img.shields.io/badge/license-MIT-7F5AF0" alt="MIT license" />
-  <a href="https://github.com/bossalone/pages-gate/stargazers"><img src="https://img.shields.io/github/stars/bossalone/pages-gate?color=7F5AF0" alt="Stars" /></a>
+  <a href="https://github.com/velutinous/pages-gate/stargazers"><img src="https://img.shields.io/github/stars/velutinous/pages-gate?color=7F5AF0" alt="Stars" /></a>
 </p>
 
 ---
@@ -28,7 +28,7 @@ You built a site on Cloudflare Pages and want a password on it: a staging build,
 
 ```bash
 mkdir -p functions
-curl -o functions/_middleware.js https://raw.githubusercontent.com/bossalone/pages-gate/main/functions/_middleware.js
+curl -o functions/_middleware.js https://raw.githubusercontent.com/velutinous/pages-gate/main/functions/_middleware.js
 ```
 
 **2. Set the password.** In the Cloudflare dashboard, open your Pages project, go to **Settings → Variables and Secrets**, and add `GATE_PASSWORD` as a secret.

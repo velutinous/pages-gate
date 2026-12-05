@@ -1,6 +1,6 @@
 /**
  * pages-gate: password-protect a Cloudflare Pages site with one file.
- * https://github.com/bossalone/pages-gate
+ * https://github.com/velutinous/pages-gate
  *
  * Drop this file into `functions/_middleware.js`, set GATE_PASSWORD in your
  * Pages project's environment variables, and deploy. That's it.
